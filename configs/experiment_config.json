@@ -1,0 +1,24 @@
+{
+  "dataset": "MovieLens-100K",
+  "research_users": 703,
+  "training_positives": 41644,
+  "validation_positives": 5285,
+  "test_positives": 5315,
+  "seeds": [
+    42,
+    123,
+    999
+  ],
+  "epochs": 10,
+  "batch_size": 1024,
+  "embedding_dimension": 16,
+  "learning_rate": 0.001,
+  "selection": "validation NDCG@10",
+  "candidates_per_case": 100,
+  "methods": [
+    "uniform",
+    "dns_M5",
+    "dns_M20",
+    "truncated_dns_M20_q1"
+  ]
+}
