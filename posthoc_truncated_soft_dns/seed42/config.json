@@ -1,0 +1,13 @@
+{
+    "sampler": "truncated_soft_dns",
+    "dataset": "MovieLens-100K",
+    "candidate_pool_size": 20,
+    "exclude_top": 1,
+    "temperature": 1.0,
+    "seed": 42,
+    "epochs_requested": 10,
+    "best_epoch": 10,
+    "selection_metric": "validation_NDCG@10",
+    "posthoc_extension": true,
+    "test_set_accessed_for_this_extension": false
+}
